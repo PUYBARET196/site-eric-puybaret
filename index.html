@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eric Puybaret, illustrateur</title>
+<meta name="description" content="Le site d’Eric Puybaret, illustrateur et peintre : nouveaux albums, galerie d’œuvres à parcourir par univers et par couleur, expositions et contact.">
+<link rel="canonical" href="https://www.ericpuybaret.com/">
+<meta property="og:title" content="Eric Puybaret, illustrateur">
+<meta property="og:description" content="Albums, peintures et univers oniriques.">
+<meta property="og:image" content="https://www.ericpuybaret.com/img/l/aqua1.webp">
+<meta name="theme-color" content="#510e04">
+<link rel="icon" href="img/s/portrait.webp" type="image/webp">
+<link rel="preload" as="image" href="img/l/aqua1.webp">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#galerie">Aller à la galerie</a>
+
+<header class="nav" id="nav">
+  <a class="nom" href="#accueil">Eric Puybaret</a>
+  <button id="menu" aria-expanded="false" aria-controls="liens">Menu</button>
+  <nav id="liens" aria-label="Navigation principale">
+    <a href="#nouveautes">Nouveautés</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#agenda">Agenda</a>
+    <a href="#livres">Livres</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <img src="img/l/aqua1.webp" width="3896" height="2560" alt="Une fillette en robe blanche face à un cavalier monté sur un poisson aux nageoires de feu, dans un paysage rouge" fetchpriority="high">
+  <div class="titre">
+    <h1>Eric <br>Puybaret</h1>
+    <p>Illustrateur et peintre</p>
+  </div>
+</section>
+
+<!-- NOUVEAUTÉS : les trois vignettes d’entrée. Chacune mène à la section du livre. -->
+<section class="nouv" id="nouveautes">
+  <h2>En ce moment</h2>
+  <div class="trois">
+    <a href="#code612"><img src="img/s/couv-code.webp" width="2193" height="2924" alt=""><span><b>Code 612</b>Michel Bussi<br>5 novembre 2026</span></a>
+    <a href="#arbre"><img src="img/s/couv-arbre.webp" width="500" height="711" alt=""><span><b>L’Arbre aux mille noms</b>Juliette Rimetz<br>23 octobre 2026</span></a>
+    <a href="#bateau"><img src="img/s/couv-bateau.webp" width="2848" height="4019" alt=""><span><b>Le Bateau de papier</b>Bernard Villiot<br>16 octobre 2024</span></a>
+  </div>
+  <blockquote>
+    <p>Le monde de la réalité a ses limites ; le monde de l’imagination est sans frontières.</p>
+    <cite>Jean-Jacques Rousseau</cite>
+  </blockquote>
+</section>
+
+<!-- UN LIVRE = une section. data-o ouvre l’image dans la visionneuse. -->
+<section class="livre code" id="code612">
+  <svg class="dune" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 121V74C240 8 520 0 800 52s430 58 640 6v63z"/></svg>
+  <div class="corps">
+    <img class="couv" src="img/s/couv-code.webp" width="2193" height="2924" alt="Couverture de Code 612, qui a tué le Petit Prince ?" loading="lazy">
+    <div class="txt">
+      <h2>Code 612, qui a tué le Petit Prince ?</h2>
+      <p class="qui">Michel Bussi, Presses de la Cité<br>Paru le 5 novembre 2026</p>
+      <p>Une enquête haletante et poétique qui se déploie comme un jeu de piste doublé d’un hommage. Pour les 80 ans du Petit Prince, le roman culte de Michel Bussi renaît dans une somptueuse édition que j’ai l’honneur d’illustrer.</p>
+      <p><a class="lien" href="https://fr.style.yahoo.com/cinq-ans-apr%C3%A8s-parution-roman-060012734.html" target="_blank" rel="noopener">Lire l’article de presse</a></p>
+    </div>
+  </div>
+  <div class="planches" data-planches="code1 code2 code5 code6 code3"></div>
+</section>
+
+<section class="livre arbre" id="arbre">
+  <svg class="dune" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 121V40c200 60 420 70 690 26S1200-6 1440 48v73z"/></svg>
+  <div class="corps">
+    <img class="couv" src="img/s/couv-arbre.webp" width="500" height="711" alt="Couverture de L’Arbre aux mille noms" loading="lazy">
+    <div class="txt">
+      <h2>L’Arbre aux mille noms</h2>
+      <p class="qui">Juliette Rimetz, éditions Zolevara<br>Paru le 23 octobre 2026</p>
+      <p>Au fil des saisons, Robin se prépare avec sa famille à un voyage un peu particulier : aller à la rencontre d’un arbre aussi lointain que légendaire. Et s’il suffisait de se mettre à hauteur d’enfant pour enfin voir l’essentiel, la beauté pure, libre et éclatante d’un arbre en or ?</p>
+      <p><a class="lien" href="https://www.armitiere.com/editeur/zolevara/" target="_blank" rel="noopener">Trouver le livre en librairie</a></p>
+    </div>
+  </div>
+  <div class="planches" data-planches="arbre1 arbre2 arbre3"></div>
+</section>
+
+<section class="livre bateau" id="bateau">
+  <svg class="dune" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 121V66c120-40 240-40 360 0s240 40 360 0 240-40 360 0 240 40 360 0v55z"/></svg>
+  <div class="corps">
+    <img class="couv" src="img/s/couv-bateau.webp" width="2848" height="4019" alt="Couverture du Bateau de papier" loading="lazy">
+    <div class="txt">
+      <h2>Le Bateau de papier</h2>
+      <p class="qui">Bernard Villiot, éditions Margot<br>Paru le 16 octobre 2024</p>
+      <p>Amalia rêve de prendre la mer, et n’a pour cela qu’un bateau de papier. Un matin, malgré les moqueries du village, elle s’en va.</p>
+      <p><a class="lien" href="https://www.librest.com/livres/le-bateau-de-papier-bernard-villiot_0-11520375_9782494797260.html" target="_blank" rel="noopener">Trouver le livre en librairie</a></p>
+    </div>
+  </div>
+  <div class="planches" data-planches="bateau1 bateau4 bateau3 bateau2 bateau6 bateau5"></div>
+</section>
+
+<section class="galerie" id="galerie">
+  <div class="tete">
+    <h2>Galerie</h2>
+    <p>Choisissez un univers, une couleur, ou cherchez un mot : poisson, phare, danseuse…</p>
+  </div>
+  <div class="filtres">
+    <div class="univers" id="univers" role="group" aria-label="Filtrer par univers"></div>
+    <div class="teintes" id="teintes" role="group" aria-label="Filtrer par couleur"></div>
+    <input id="cherche" type="search" placeholder="Chercher une image" aria-label="Chercher une image">
+  </div>
+  <p class="compte" id="compte" aria-live="polite"></p>
+  <div class="mur" id="mur"></div>
+  <p class="suite"><button id="plus">Voir toutes les images</button></p>
+</section>
+
+<!-- AGENDA : ajouter un <li> dans « À venir » pour chaque nouvelle date, puis le déplacer dans la liste de l’année une fois passée. -->
+<section class="agenda" id="agenda">
+  <img src="img/l/d20.webp" width="2390" height="1231" alt="Des oiseaux perchés sur un fil dans la brume verte" loading="lazy">
+  <div class="dates">
+    <h2>Agenda</h2>
+    <h3 class="quand">À venir</h3>
+    <ol>
+      <li><time datetime="2027-01-15">15 janvier 2027</time><div><h3>Dédicace en Grèce</h3><p>Le lieu et l’horaire seront précisés prochainement.</p></div></li>
+    </ol>
+    <p class="note">Les autres dates seront annoncées ici et sur <a href="https://www.instagram.com/eric_puybaret/" target="_blank" rel="noopener">Instagram</a>.</p>
+    <h3 class="quand">En 2026</h3>
+    <ol>
+      <li><time datetime="2026-11-05">5 novembre</time><div><h3>Code 612 en librairie</h3><p>L’édition illustrée du roman de Michel Bussi, aux Presses de la Cité.</p></div></li>
+      <li><time datetime="2026-10-23">23 octobre</time><div><h3>L’Arbre aux mille noms en librairie</h3><p>Un album écrit par Juliette Rimetz, aux éditions Zolevara.</p></div></li>
+      <li><time datetime="2026-10-08">8 au 11 octobre</time><div><h3>Festival Troyes Mille Pages</h3><p>Invité de la 40<sup>e</sup> édition, Espace Argence, Troyes.</p></div></li>
+      <li><time datetime="2026-09-21">21 septembre au 23 octobre</time><div><h3>Exposition autour de Graines de cabanes</h3><p>Maison des loisirs et des arts, Sannois, avec la Galerie Robillard.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="livres" id="livres">
+  <div class="gauche">
+    <h2>Livres</h2>
+    <p>Albums, contes, livres-disques et bandes dessinées, du plus récent au tout premier.</p>
+    <img src="img/l/d18.webp" width="1716" height="884" alt="Deux morses en maillot rayé" loading="lazy">
+  </div>
+  <!-- LA PILE : un <li> par livre, du plus récent au plus ancien. Les 20 premiers sont visibles, les autres après un clic. -->
+  <div>
+  <ol class="pile" id="pile">
+    <li><b>Code 612</b><span>Michel Bussi, Presses de la Cité</span><i>2026</i></li>
+    <li><b>L’Arbre aux mille noms</b><span>Juliette Rimetz, Zolevara</span><i>2026</i></li>
+    <li><b>Une petite clef d’or</b><span>Fabrice Colin, Gautier-Languereau</span><i>2025</i></li>
+    <li><b>Le Magicien d’Oz</b><span>L. Frank Baum et Christine Palluy, Lito</span><i>2025</i></li>
+    <li><b>Charles de Foucauld, dis-nous en qui tu crois !</b><span>Bénédicte Delelis, Mame</span><i>2025</i></li>
+    <li><b>Le Bateau de papier</b><span>Bernard Villiot, Margot</span><i>2024</i></li>
+    <li><b>Les Antres, tome 2</b><span>Delcourt</span><i>2024</i></li>
+    <li><b>Les Baisers envoyés</b><span>Véronique Olmi, Michel Lafon</span><i>2023</i></li>
+    <li><b>Mon compagnon de prière</b><span>Charlotte Grossetête, Magnificat</span><i>2023</i></li>
+    <li><b>Les Antres, tome 1</b><span>Delcourt</span><i>2022</i></li>
+    <li><b>Croc-Blanc</b><span>Jack London et Christine Palluy, Lito</span><i>2022</i></li>
+    <li><b>Claire de Castelbajac, dis-nous en qui tu crois !</b><span>Bénédicte Delelis, Mame</span><i>2022</i></li>
+    <li><b>Pandore, cette nuit</b><span>Gautier-Languereau</span><i>2021</i></li>
+    <li><b>Le Livre de prière des grands-parents</b><span>Sylvie Bethmont-Gallerand, Mame</span><i>2021</i></li>
+    <li><b>La Belle et la Bête</b><span>Marlène Jobert, Glénat Jeunesse</span><i>2020</i></li>
+    <li><b>Le Mur</b><span>Caroline Fait, La Martinière</span><i>2020</i></li>
+    <li><b>Le Château intérieur</b><span>Judith Bouilloc, Mame</span><i>2020</i></li>
+    <li><b>Jean-Paul II, dis-nous en qui tu crois !</b><span>Bénédicte Delelis, Mame</span><i>2020</i></li>
+    <li><b>Mon compagnon vers Pâques</b><span>Charlotte Grossetête, Magnificat</span><i>2020</i></li>
+    <li><b>Rodrigo et les petits papiers</b><span>Heyna Bé, La Martinière</span><i>2019</i></li>
+    <li><b>La Naissance du printemps</b><span>Roxane Marie Galliez, Balivernes</span><i>2019</i></li>
+    <li><b>La Harpe de la Reine</b><span>Carl Norac, Little Village</span><i>2019</i></li>
+    <li><b>Cyrano de Bergerac</b><span>Edmond Rostand, Fleurus</span><i>2019</i></li>
+    <li><b>Le Merveilleux Voyage de Nils Holgersson à travers la Suède</b><span>Selma Lagerlöf et Marc Séassau, Lito</span><i>2019</i></li>
+    <li><b>Chiara, dis-nous en qui tu crois !</b><span>Bénédicte Delelis, Mame</span><i>2019</i></li>
+    <li><b>Le Livre de prière de la famille</b><span>Mathilde Ray, Mame</span><i>2019</i></li>
+    <li><b>Le Livre de prière du couple</b><span>Isabelle Chevignard et Mathilde de Robien, Mame</span><i>2019</i></li>
+    <li><b>Mon compagnon vers Noël</b><span>Charlotte Grossetête, Magnificat</span><i>2019</i></li>
+    <li><b>Les Contes du réveil matin</b><span>Michel Bussi, Delcourt</span><i>2018</i></li>
+    <li><b>Émilie Jolie</b><span>Philippe Chatel, Gautier-Languereau</span><i>2018</i></li>
+    <li><b>Jolis contes de princesses</b><span>Charlotte Grossetête et Raffaella, Fleurus</span><i>2018</i></li>
+    <li><b>Prières autour de mon berceau</b><span>Karine-Marie Amiot, Mame</span><i>2018</i></li>
+    <li><b>Quetzalcóatl</b><span>Taï-Marc Le Thanh, Gautier-Languereau</span><i>2017</i></li>
+    <li><b>Le Jouet des vents</b><span>La Martinière</span><i>2017</i></li>
+    <li><b>Alice au pays des merveilles</b><span>Lewis Carroll, La Martinière</span><i>2017</i></li>
+    <li><b>Jolis contes de Perrault</b><span>Raffaella, Fleurus</span><i>2017</i></li>
+    <li><b>L’Évangile raconté par les animaux</b><span>Bénédicte Delelis, Mame</span><i>2017</i></li>
+    <li><b>Prières</b><span>Mame</span><i>2017</i></li>
+    <li><b>Les Fabuleux Navires du capitaine Squid</b><span>Margot</span><i>2016</i></li>
+    <li><b>Suite for Human Nature</b><span>Diane Charlotte Lampert, Atheneum</span><i>2016</i></li>
+    <li><b>Mère Teresa, dis-nous en qui tu crois !</b><span>Bénédicte Delelis, Mame</span><i>2016</i></li>
+    <li><b>Alice au pays des merveilles : dans le terrier du lapin blanc</b><span>Lewis Carroll, La Martinière</span><i>2015</i></li>
+    <li><b>Contes du grenier</b><span>Emmanuelle et Benoît de Saint Chamas, Éditions du Jasmin</span><i>2015</i></li>
+    <li><b>Tintamarre et Charivari</b><span>Fleurus</span><i>2015</i></li>
+    <li><b>François, dis-nous en qui tu crois !</b><span>Bénédicte Delelis, Mame</span><i>2015</i></li>
+    <li><b>Mireille</b><span>Anne-Fleur Drillon, Margot</span><i>2014</i></li>
+    <li><b>Le Sourire de la nuit</b><span>Roxane Marie Galliez, La Martinière</span><i>2014</i></li>
+    <li><b>Les Voyages fantastiques de Jules Verne</b><span>Claude Carré, Auzou</span><i>2014</i></li>
+    <li><b>Histoires de Noël à lire avec papa et maman</b><span>Ghislaine Biondi, Fleurus</span><i>2014</i></li>
+    <li><b>Le Monde merveilleux de mes 7 ans</b><span>Charlotte Grossetête, Fleurus</span><i>2014</i></li>
+    <li><b>Thérèse, dis-nous en qui tu crois !</b><span>Bénédicte Delelis, Mame</span><i>2014</i></li>
+    <li><b>J’ai laissé mon âme au vent</b><span>Roxane Marie Galliez, La Martinière</span><i>2013</i></li>
+    <li><b>Le Petit Elfe Ferme-l’Œil</b><span>Hans Christian Andersen, Fleurus</span><i>2013</i></li>
+    <li><b>Mon alphabet des chevaliers</b><span>Juliette Parachini-Deny, Fleurus</span><i>2013</i></li>
+    <li><b>Un miracle de Noël</b><span>Sophie de Mullenheim, Mame</span><i>2013</i></li>
+    <li><b>Prières à Marie autour de mon berceau</b><span>Camille Pierre, Mame</span><i>2013</i></li>
+    <li><b>Van, dis-nous en qui tu crois !</b><span>Bénédicte Delelis, Mame</span><i>2013</i></li>
+    <li><b>La Belle Nuit de Noël</b><span>Clement C. Moore, Gautier-Languereau</span><i>2012</i></li>
+    <li><b>Le Grand Imaginier des métiers</b><span>Gautier-Languereau</span><i>2012</i></li>
+    <li><b>Ulysse</b><span>Nicolas Jaillet, d’après Homère, Lito</span><i>2012</i></li>
+    <li><b>Petit Dragon est maladroit</b><span>Yann Walcker, Auzou</span><i>2012</i></li>
+    <li><b>La Bible des familles</b><span>Desclée de Brouwer</span><i>2012</i></li>
+    <li><b>Ma première louange</b><span>Karine-Marie Amiot, Mame</span><i>2012</i></li>
+    <li><b>La Belle au bois dormant</b><span>Élodie Fondacci, Gautier-Languereau</span><i>2011</i></li>
+    <li><b>Une chanson douce</b><span>Henri Salvador, Casterman</span><i>2011</i></li>
+    <li><b>When You Wish Upon a Star</b><span>Ned Washington et Leigh Harline, Imagine</span><i>2011</i></li>
+    <li><b>Le Petit Livre de mon baptême</b><span>Karine-Marie Amiot, Mame</span><i>2011</i></li>
+    <li><b>Over the Rainbow</b><span>E. Y. Harburg et Harold Arlen, Imagine</span><i>2010</i></li>
+    <li><b>Contes du Japon</b><span>Mayumi Watanabe, Éditions du Jasmin</span><i>2010</i></li>
+    <li><b>Le Capitaine Pff et le dragon rouge</b><span>Didier Sustrac, Thomas Jeunesse</span><i>2010</i></li>
+    <li><b>Le Livre magique des contes infinis</b><span>Gautier-Languereau</span><i>2010</i></li>
+    <li><b>Le Corbeau et le Renard</b><span>Chantal Tartare-Serrat, Retz</span><i>2010</i></li>
+    <li><b>Le Grand Mage d’Uzinagaz</b><span>Gautier-Languereau</span><i>2009</i></li>
+    <li><b>Comme un poisson : l’histoire du commandant Cousteau</b><span>Jennifer Berne, Gautier-Languereau</span><i>2009</i></li>
+    <li><b>The Nutcracker</b><span>John Cech, d’après E. T. A. Hoffmann, Sterling</span><i>2009</i></li>
+    <li><b>À la recherche du bonheur</b><span>Juliette Saumande, Auzou</span><i>2009</i></li>
+    <li><b>Poésies des petits bonheurs</b><span>Virginie Aladjidi et Caroline Pellissier, Fleurus</span><i>2009</i></li>
+    <li><b>Mon baptême</b><span>Karine-Marie Amiot et Sophie de Mullenheim, Mame</span><i>2009</i></li>
+    <li><b>Prières de Noël à chanter pour mon bébé</b><span>Virginie Aladjidi et Caroline Pellissier, Mame</span><i>2009</i></li>
+    <li><b>Les Îlots de Piédestal</b><span>Gautier-Languereau</span><i>2008</i></li>
+    <li><b>Puff le dragon</b><span>Peter Yarrow et Lenny Lipton, Gautier-Languereau</span><i>2008</i></li>
+    <li><b>Déclaration universelle des droits de l’homme</b><span>Nations unies, Gautier-Languereau</span><i>2008</i></li>
+    <li><b>La Flûte prodigieuse</b><span>Agnès Bertron-Martin, Père Castor</span><i>2008</i></li>
+    <li><b>Poésies du monde entier</b><span>Virginie Aladjidi et Caroline Pellissier, Fleurus</span><i>2008</i></li>
+    <li><b>Prières à chanter pour mon bébé</b><span>Virginie Aladjidi et Caroline Pellissier, Mame</span><i>2008</i></li>
+    <li><b>Chut, le roi pourrait t’entendre !</b><span>Didier Sustrac, Gautier-Languereau</span><i>2007</i></li>
+    <li><b>L’Opéra Plouf</b><span>Pol Serge Kakon, Père Castor</span><i>2007</i></li>
+    <li><b>Qamar az-Zaman et la princesse de la Chine</b><span>Marie-Claire Baillaud, Éditions du Jasmin</span><i>2007</i></li>
+    <li><b>Le Premier Livre des merveilles</b><span>Nathaniel Hawthorne, Hachette Jeunesse</span><i>2007</i></li>
+    <li><b>Le Château de Vincennes</b><span>Corinne Albaut, Éditions du patrimoine</span><i>2007</i></li>
+    <li><b>La Grande Histoire de mes 6 ans</b><span>Charlotte Grossetête, Fleurus</span><i>2007</i></li>
+    <li><b>Théo</b><span>Vincent Villeminot, Fleurus</span><i>2007</i></li>
+    <li><b>Les Échasses rouges</b><span>Gautier-Languereau</span><i>2006</i></li>
+    <li><b>Contes des six trésors</b><span>Emmanuelle et Benoît de Saint Chamas, Éditions du Jasmin</span><i>2006</i></li>
+    <li><b>Au fil des contes</b><span>Milan</span><i>2006</i></li>
+    <li><b>Sagesses du monde entier</b><span>Virginie Aladjidi et Caroline Pellissier, Fleurus</span><i>2006</i></li>
+    <li><b>Le Monde extraordinaire de mes 6 ans</b><span>Charlotte Grossetête, Fleurus</span><i>2006</i></li>
+    <li><b>Graines de cabanes</b><span>Philippe Lechermeier, Gautier-Languereau</span><i>2005</i></li>
+    <li><b>Le Grand Orchestre Von Bémol</b><span>Mathilde Barat, Gautier-Languereau</span><i>2005</i></li>
+    <li><b>Lucas</b><span>Ève-Marie Bouché, Fleurus</span><i>2005</i></li>
+    <li><b>Les Trois Petits Cochons</b><span>Joseph Jacobs, Magnard Jeunesse</span><i>2004</i></li>
+    <li><b>Des dragons et des chevaliers</b><span>Claire Renaud, Fleurus</span><i>2004</i></li>
+    <li><b>Une sorcière dans le coffre à jouets</b><span>Catherine Lamon-Mignot, Hachette Jeunesse</span><i>2004</i></li>
+    <li><b>Au fil de l’eau</b><span>Franck Girard et Marie-Odile Fordacq, Tourbillon</span><i>2004</i></li>
+    <li><b>Le Livre de la foi des petits enfants</b><span>Christine Pedotti, Mame</span><i>2004</i></li>
+    <li><b>Angèle au bout de la nuit</b><span>Marie-Astrid Bailly-Maître, Gautier-Languereau</span><i>2003</i></li>
+    <li><b>Au zoo !</b><span>Anne-Sophie Baumann, Tourbillon</span><i>2003</i></li>
+    <li><b>Cache-Lune</b><span>Gautier-Languereau</span><i>2002</i></li>
+    <li><b>Gare au dragon !</b><span>Philippe Barbeau, Père Castor</span><i>2002</i></li>
+    <li><b>Un cadeau en hiver</b><span>Christine Frasseto, Père Castor</span><i>2002</i></li>
+    <li><b>L’Été de mes 10 ans</b><span>Claire Mazard, Père Castor</span><i>2002</i></li>
+    <li><b>Le Grand Voyage de Mimolette</b><span>Christian Jolibois, Père Castor</span><i>2002</i></li>
+    <li><b>Moitié de poulet</b><span>Christine Frasseto, Père Castor</span><i>2001</i></li>
+    <li><b>Aïe et Ouille</b><span>Mireille Barataud, Retz</span><i>2001</i></li>
+    <li><b>Mes premières prières</b><span>Deux Coqs d’or</span><i>2001</i></li>
+    <li><b>Gaspard le renard et Gaston le héron</b><span>Laurence Tichit, Gautier-Languereau</span><i>2000</i></li>
+    <li><b>Barnabé, le chat-beauté</b><span>Florence Grazia, Gautier-Languereau</span><i>2000</i></li>
+    <li><b>Au pays de l’alphabet</b><span>Gautier-Languereau</span><i>1999</i></li>
+    <li><b>800 nouvelles histoires drôles</b><span>Mary Touquet, Hachette Jeunesse</span><i>1999</i></li>
+  </ol>
+  <p class="suite" hidden><button id="pluslivres" aria-controls="pile"></button></p>
+  </div>
+</section>
+
+<section class="apropos" id="apropos">
+  <img src="img/l/portrait.webp" width="1483" height="1440" alt="Un gibbon blanc au regard doux, derrière deux barreaux" loading="lazy">
+  <div>
+    <h2>À propos</h2>
+    <p>Eric Puybaret est né à Vichy en 1976. Il étudie l’illustration à l’École nationale supérieure des arts décoratifs de Paris.</p>
+    <p>En 1999, il est distingué à la Foire du livre pour enfants de Bologne et publie son premier album, <em>Au pays de l’alphabet</em>. Son œuvre compte aujourd’hui plus de cent livres, traduits dans plusieurs langues.</p>
+    <p>Illustrateur à Marseille, il peint aussi la ville et ses calanques, et compose des tableaux où poissons géants, danseuses et feuille d’or se partagent de grands ciels vides.</p>
+    <p><a class="lien" href="#galerie" data-col="marseille">Voir les peintures de Marseille</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+  <div>
+    <h2>Contact</h2>
+    <p>Pour un projet de livre, une exposition, une rencontre ou un original :</p>
+    <p class="mail"><a href="mailto:ericpuybaret@hotmail.fr">ericpuybaret@<wbr>hotmail.fr</a></p>
+    <p class="res"><a href="https://www.instagram.com/eric_puybaret/" target="_blank" rel="noopener">Instagram</a> <a href="https://www.facebook.com/ericpuybaret/" target="_blank" rel="noopener">Facebook</a></p>
+  </div>
+  <p class="droits">© Eric Puybaret 2026. Toutes les images sont protégées par le droit d’auteur.</p>
+</footer>
+
+<dialog id="vue" aria-label="Image agrandie">
+  <figure><img id="vimg" alt=""><figcaption><b id="vtitre"></b><span id="vdesc"></span><span id="vnum"></span></figcaption></figure>
+  <button id="prec" aria-label="Image précédente"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button id="suiv" aria-label="Image suivante"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+  <button id="ferme" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</dialog>
+
+<script src="js/oeuvres.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
