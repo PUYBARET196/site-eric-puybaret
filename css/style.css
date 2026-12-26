@@ -128,7 +128,7 @@ time{font:400 clamp(26px,2.8vw,38px)/1.1 var(--titre);-webkit-text-stroke:.012em
 .apropos{background:var(--jade);color:#0c160d;display:grid;grid-template-columns:1fr 1fr;align-items:center}
 .apropos>img{width:100%;height:100%;object-fit:cover}
 .apropos>div{padding:clamp(50px,6vw,100px) var(--marge) clamp(50px,6vw,100px) clamp(24px,5vw,80px);font-size:clamp(19px,1.6vw,22px)}
-.apropos h2{margin-bottom:.4em}
+.apropos h2{margin-bottom:.4em}.apropos p{text-align:justify;hyphens:auto}
 
 /* Contact */
 .contact{background:var(--ciel) url(../img/l/alice.webp) 0 45%/cover;color:#0a2426;padding:clamp(40px,4.5vw,64px) var(--marge) 20px;display:flex;flex-direction:column;gap:clamp(24px,3vw,40px)}
