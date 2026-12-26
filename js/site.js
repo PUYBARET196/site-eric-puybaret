@@ -88,6 +88,10 @@ $('liens').addEventListener('click', () => ouvre(false));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') ouvre(false); });
 new IntersectionObserver(([e]) => nav.classList.toggle('plein', !e.isIntersecting), {rootMargin:'-70px 0px 0px'}).observe(document.querySelector('.titre'));
 const liens = [...$('liens').children], cible = {code612:'nouveautes', arbre:'nouveautes', bateau:'nouveautes'};
-const oeil = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const id = cible[e.target.id] || e.target.id; liens.forEach(a => a.classList.toggle('ici', a.hash === '#' + id)); } }), {rootMargin:'-45% 0px -50%'});
+let section = '', fond = false;
+const souligne = () => liens.forEach(a => a.classList.toggle('ici', a.hash === '#' + (fond ? 'contact' : section)));
+const oeil = new IntersectionObserver(es => { es.forEach(e => { if (e.isIntersecting) section = cible[e.target.id] || e.target.id; }); souligne(); }, {rootMargin:'-45% 0px -50%'});
+/* Contact est trop court pour atteindre le milieu de l’écran : on le souligne quand le bas de page est visible */
+new IntersectionObserver(([e]) => { fond = e.isIntersecting; souligne(); }).observe(document.querySelector('.droits'));
 document.querySelectorAll('section[id],footer').forEach(s => oeil.observe(s));
 }
