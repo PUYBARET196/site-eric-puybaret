@@ -25,7 +25,9 @@ const bouton = (zone, val, contenu, clic, nom) => {
   if (nom) { b.setAttribute('aria-label', nom); b.title = nom; }
   b.onclick = clic; zone.append(b);
 };
-for (const c in COLS) bouton($('univers'), c, COLS[c], () => { col = c; maj(); });
+/* Univers sans bouton de filtre : leurs images restent visibles dans « Tout » */
+const SANS_BOUTON = ['arbre', 'bateau'];
+for (const c in COLS) if (!SANS_BOUTON.includes(c)) bouton($('univers'), c, COLS[c], () => { col = c; maj(); });
 bouton($('teintes'), '', 'Toutes les couleurs', () => { teinte = ''; maj(); });
 for (const t in TEINTES) {
   const i = document.createElement('i'); i.style.setProperty('--c', TEINTES[t][0]);
