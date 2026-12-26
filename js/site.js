@@ -35,7 +35,7 @@ for (const t in TEINTES) {
 }
 const peindre = () => {
   const m = plat(mot.trim());
-  liste = OEUVRES.filter(o => (col === 'tout' || o.col === col) && (!teinte || o.teinte === teinte) && (!m || plat([o.desc, o.titre || '', COLS[o.col], o.col].join(' ')).includes(m)));
+  liste = OEUVRES.filter(o => (col === 'tout' || o.col === col) && (!teinte || o.teinte === teinte) && (!m || plat([o.desc, o.titre || '', o.legende || '',COLS[o.col], o.col].join(' ')).includes(m)));
   const libre = col === 'tout' && !teinte && !m, vus = libre && !tout ? liste.slice(0, PREMIERES) : liste;
   $('mur').replaceChildren(...vus.map(vignette));
   $('plus').parentNode.hidden = vus.length === liste.length;
@@ -59,7 +59,7 @@ const montre = k => {
   const o = PAR_ID[serie[n]], im = $('vimg');
   im.src = `img/s/${o.id}.webp`; im.alt = o.desc;
   const g = new Image(); g.onload = () => { if (serie[n] === o.id) im.src = g.src; }; g.src = `img/l/${o.id}.webp`;
-  $('vtitre').textContent = o.titre || COLS[o.col]; $('vdesc').textContent = o.desc; $('vnum').textContent = `${n + 1} sur ${serie.length}`;
+  $('vtitre').textContent = o.titre || COLS[o.col]; $('vdesc').textContent = o.legende || o.desc; $('vnum').textContent = `${n + 1} sur ${serie.length}`;
   vue.style.setProperty('--v', TEINTES[o.teinte][1]);
   new Image().src = `img/s/${serie[(n + 1) % serie.length]}.webp`;
 };
