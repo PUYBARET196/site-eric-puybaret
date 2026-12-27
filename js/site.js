@@ -54,16 +54,18 @@ peindre();
 
 /* Visionneuse */
 const vue = $('vue'); let serie = [], n = 0;
+/* Les œuvres sont en .webp ; une couverture donne son nom complet */
+const fichier = (taille, id) => `img/${taille}/${id.includes('.') ? id : id + '.webp'}`;
 const montre = k => {
   n = (k + serie.length) % serie.length;
   const o = PAR_ID[serie[n]], im = $('vimg');
-  im.src = `img/s/${o.id}.webp`; im.alt = o.desc; im.style.maxHeight = '';
+  im.src = fichier('s', o.id); im.alt = o.desc; im.style.maxHeight = '';
   /* Une petite couverture n’est pas agrandie au point d’être floue */
-  const g = new Image(); g.onload = () => { if (serie[n] !== o.id) return; im.src = g.src; if (o.couv) im.style.maxHeight = g.naturalHeight * 1.4 + 'px'; }; g.src = `img/l/${o.id}.webp`;
+  const g = new Image(); g.onload = () => { if (serie[n] !== o.id) return; im.src = g.src; if (o.couv) im.style.maxHeight = g.naturalHeight * 1.4 + 'px'; }; g.src = fichier('l', o.id);
   $('vtitre').textContent = o.titre || COLS[o.col]; $('vdesc').textContent = o.legende || o.desc; $('vnum').textContent = `${n + 1} sur ${serie.length}`;
   vue.style.setProperty('--v', TEINTES[o.teinte][1]);
   $('prec').hidden = $('suiv').hidden = $('vnum').hidden = serie.length < 2;
-  new Image().src = `img/s/${serie[(n + 1) % serie.length]}.webp`;
+  new Image().src = fichier('s', serie[(n + 1) % serie.length]);
 };
 const ouvreVue = id => { montre(serie.indexOf(id)); vue.showModal(); document.documentElement.style.overflow = 'hidden'; };
 document.addEventListener('click', e => {
