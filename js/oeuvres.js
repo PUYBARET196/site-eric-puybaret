@@ -34,7 +34,7 @@ d29|personnages|clair|Une femme-pétale penchée sur un enfant casqué
 mars12|marseille|bleu|Un homme debout à la proue, entre deux falaises blanches|Calanque des contrebandiers
 d48|personnages|nuit|Une femme drapée d’or sous un ciel d’étoiles
 d31|paysages|bleu|Un paquebot grand comme une ville
-arbre3|arbre|rouge|Un volcan rouge et des reptiles volants
+arbre3|arbre|rouge|Un volcan rouge et des reptiles volants|Paysages|Extrait de « L’Arbre aux mille noms », éditions Zolevara, 2026
 d52|betes|vert|Deux gibbons blancs derrière les barreaux
 d45|paysages|vert|Des enfants cachés dans une forêt ronde
 d30|paysages|bleu|Une plage d’hiver, ses cabines et ses baigneurs
