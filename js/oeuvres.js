@@ -18,7 +18,7 @@ bateau4|bateau|or|Un tentacule géant salue un petit bateau à vapeur|Bestiaire|
 aqua3|betes|nuit|Un grand poisson rouge plane au-dessus d’une baleine étoilée
 d33|paysages|rouge|Une cité perchée au-dessus d’une mer de brume rose
 d47|personnages|bleu|Une dame en robe d’hiver devant un mur enneigé
-arbre1|arbre|or|Un enfant au pied d’un arbre-dragon
+arbre1|arbre|or|Un enfant au pied d’un arbre-dragon|Personnages|Extrait de « L’Arbre aux mille noms », éditions Zolevara, 2026
 d08|betes|clair|Un ours blanc sur la banquise
 mars1|marseille|or|Les barques sous le viaduc|Vallon des Auffes
 d40|personnages|or|Une sirène dans sa baignoire
@@ -29,7 +29,7 @@ d25|betes|vert|Une grenouille géante et un petit magicien
 d09|paysages|clair|Un homme immense au pied de la montagne
 aqua2|betes|bleu|Un poisson à l’œil d’or échoué dans la tempête
 d18|betes|or|Deux morses en maillot rayé
-bateau1|bateau|nuit|Le bateau franchit une vague énorme|Paysage|Extrait de « Le Bateau de papier », éditions Margot, 2024
+bateau1|bateau|nuit|Le bateau franchit une vague énorme|Paysages|Extrait de « Le Bateau de papier », éditions Margot, 2024
 d29|personnages|clair|Une femme-pétale penchée sur un enfant casqué
 mars12|marseille|bleu|Un homme debout à la proue, entre deux falaises blanches|Calanque des contrebandiers
 d48|personnages|nuit|Une femme drapée d’or sous un ciel d’étoiles
@@ -40,11 +40,11 @@ d45|paysages|vert|Des enfants cachés dans une forêt ronde
 d30|paysages|bleu|Une plage d’hiver, ses cabines et ses baigneurs
 d17|personnages|nuit|Une femme au chapeau noir et son perroquet
 mars4|marseille|bleu|Un pêcheur démêle ses filets rouges|Pêcheur sur le Vieux-Port
-code5|code|bleu|Un camion ambulant sous les palmes|Paysage|Extrait de « Code 612 », Les Presses de la Cité, 2026
+code5|code|bleu|Un camion ambulant sous les palmes|Paysages|Extrait de « Code 612 », Les Presses de la Cité, 2026
 d39|paysages|rouge|Un personnage porte une lune au milieu des volcans
 d34|personnages|bleu|Un pêcheur vêtu de feuilles, sur son rocher
 d16|betes|bleu|Un papillon bleu devant un balcon habité
-bateau2|bateau|clair|Un bateau à vapeur soulevé par le vent|Paysage|Extrait de « Le Bateau de papier », éditions Margot, 2024
+bateau2|bateau|clair|Un bateau à vapeur soulevé par le vent|Paysages|Extrait de « Le Bateau de papier », éditions Margot, 2024
 d07|paysages|nuit|Une maison rouge et un marcheur dans le soir
 d26|personnages|or|Un enfant assis sur une branche basse
 mars2|marseille|clair|Une façade rose et un cycliste|Roucas Blanc
@@ -62,7 +62,7 @@ d22|paysages|clair|Une ville renversée et ses rochers noirs
 d42|betes|vert|Un insecte vert dans les hautes herbes
 d05|personnages|or|Trois élégants passent un portail à rayures
 mars5|marseille|nuit|La mer au bout d’une rue à l’ombre|Montredon
-arbre2|arbre|vert|Un enfant chevauche un insecte entre les feuilles de ginkgo
+arbre2|arbre|vert|Un enfant chevauche un insecte entre les feuilles de ginkgo|Bestiaire|Extrait de « L’Arbre aux mille noms », éditions Zolevara, 2026
 d24|personnages|clair|Un géant endormi parmi ses jouets
 d10|paysages|or|Une maison blanche au bord d’un fleuve d’or
 tresor|matieres|or|Une porte entrouverte dans un mur d’or|Trésor
@@ -82,7 +82,7 @@ mars9|marseille|clair|Sur la digue, sous un grand nuage|Anse de la Vieille Chape
 d04|personnages|bleu|Un marin à la coiffe immense, étoile au front
 bateau5|bateau|bleu|Le petit marin remonte un drôle de poisson|Personnages|Extrait de « Le Bateau de papier », éditions Margot, 2024
 mat1|matieres|bleu|Une créature moelleuse et colorée|Doux
-code4|code|vert|Trois baobabs enserrent une petite planète rouge|Paysage|Extrait de « Code 612 », Les Presses de la Cité, 2026
+code4|code|vert|Trois baobabs enserrent une petite planète rouge|Paysages|Extrait de « Code 612 », Les Presses de la Cité, 2026
 mars10|marseille|nuit|Les vagues contre l’escalier de pierre|Bain des Dames
 d37|personnages|clair|Une femme à l’écart d’une assemblée en costume
 d51|personnages|rouge|Des enfants dans une robe de feuilles rousses
