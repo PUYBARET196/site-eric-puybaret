@@ -57,16 +57,19 @@ const vue = $('vue'); let serie = [], n = 0;
 const montre = k => {
   n = (k + serie.length) % serie.length;
   const o = PAR_ID[serie[n]], im = $('vimg');
-  im.src = `img/s/${o.id}.webp`; im.alt = o.desc;
-  const g = new Image(); g.onload = () => { if (serie[n] === o.id) im.src = g.src; }; g.src = `img/l/${o.id}.webp`;
+  im.src = `img/s/${o.id}.webp`; im.alt = o.desc; im.style.maxHeight = '';
+  /* Une petite couverture n’est pas agrandie au point d’être floue */
+  const g = new Image(); g.onload = () => { if (serie[n] !== o.id) return; im.src = g.src; if (o.couv) im.style.maxHeight = g.naturalHeight * 1.4 + 'px'; }; g.src = `img/l/${o.id}.webp`;
   $('vtitre').textContent = o.titre || COLS[o.col]; $('vdesc').textContent = o.legende || o.desc; $('vnum').textContent = `${n + 1} sur ${serie.length}`;
   vue.style.setProperty('--v', TEINTES[o.teinte][1]);
+  $('prec').hidden = $('suiv').hidden = $('vnum').hidden = serie.length < 2;
   new Image().src = `img/s/${serie[(n + 1) % serie.length]}.webp`;
 };
+const ouvreVue = id => { montre(serie.indexOf(id)); vue.showModal(); document.documentElement.style.overflow = 'hidden'; };
 document.addEventListener('click', e => {
   const b = e.target.closest('.im'); if (!b) return;
   serie = b.closest('.mur') ? liste.map(o => o.id) : [...b.parentNode.children].map(x => x.dataset.o);
-  montre(serie.indexOf(b.dataset.o)); vue.showModal(); document.documentElement.style.overflow = 'hidden';
+  ouvreVue(b.dataset.o);
 });
 vue.addEventListener('close', () => { document.documentElement.style.overflow = ''; });
 $('prec').onclick = () => montre(n - 1); $('suiv').onclick = () => montre(n + 1); $('ferme').onclick = () => vue.close();
@@ -81,6 +84,15 @@ const pile = $('pile'), plusLivres = $('pluslivres');
 const plie = v => { pile.classList.toggle('courte', v); plusLivres.setAttribute('aria-expanded', !v); plusLivres.textContent = v ? `Voir les ${pile.children.length} livres` : 'Replier la liste'; };
 plie(true); plusLivres.parentNode.hidden = false;
 plusLivres.onclick = () => { const v = !pile.classList.contains('courte'); plie(v); if (v) plusLivres.scrollIntoView({block:'center'}); };
+/* Livres dont on a la couverture (data-couv) : le pavé devient cliquable */
+const couvs = [...pile.querySelectorAll('[data-couv]')];
+couvs.forEach(li => {
+  const id = li.dataset.couv, t = li.querySelector('b'), nom = t.textContent, b = document.createElement('button');
+  PAR_ID[id] = {id, couv:true, teinte:'nuit', titre:nom, desc:`Couverture du livre ${nom}`, legende:`${li.querySelector('span').textContent}, ${li.querySelector('i').textContent}`};
+  b.textContent = nom; b.title = 'Voir la couverture'; b.setAttribute('aria-haspopup', 'dialog');
+  b.onclick = () => { serie = couvs.filter(x => x.offsetParent).map(x => x.dataset.couv); ouvreVue(id); };
+  t.replaceChildren(b);
+});
 
 /* Navigation */
 const nav = $('nav'), menu = $('menu');

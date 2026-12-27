@@ -120,6 +120,9 @@ time{font:400 clamp(26px,2.8vw,38px)/1.1 var(--titre);-webkit-text-stroke:.012em
 .pile li:nth-child(6n+5){background:#2a1a2c;margin-left:6%;width:78%}
 .pile li:nth-child(6n){background:#96c4c4;color:#0c2628;margin-left:2%;width:90%}
 .pile.courte li:nth-child(n+21){display:none}
+.pile [data-couv]{position:relative}
+.pile button{border:0;padding:0;background:none;text-align:left;cursor:pointer;text-decoration:underline 1px;text-underline-offset:4px}
+.pile button::after{content:"";position:absolute;inset:0}
 .suite{margin:34px 0 0 4%}
 #pluslivres{background:#1f0d02;color:#fff3dc;border:0;border-radius:28px;min-height:54px;padding:0 32px;font-weight:700;cursor:pointer}
 #pluslivres:hover{background:#4a2206}
@@ -143,7 +146,8 @@ time{font:400 clamp(26px,2.8vw,38px)/1.1 var(--titre);-webkit-text-stroke:.012em
 #vue{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--v,#0b1a1f);color:#f4f1e8;transition:background .6s;overflow:hidden}
 #vue::backdrop{background:#000}
 #vue figure{margin:0;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:clamp(56px,6vh,70px) clamp(10px,7vw,110px) 14px;gap:14px}
-#vimg{width:100%;height:100%;object-fit:contain}
+#vimg{width:100%;height:100%;object-fit:contain;align-self:center}
+#vue [hidden]{display:none}
 figcaption{display:flex;flex-wrap:wrap;gap:0 18px;justify-content:center;text-align:center;min-height:56px}
 #vnum{opacity:.8}
 #vue button{position:absolute;width:52px;height:52px;border:0;background:#0006;border-radius:50%;cursor:pointer;display:grid;place-items:center}
