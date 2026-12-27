@@ -14,7 +14,7 @@ code2|code|bleu|Un serpent enroulé autour d’une petite planète, le Petit Pri
 mars7|marseille|bleu|Des parasols blancs au-dessus de la mer, face aux îles|Face au Frioul
 d11|personnages|vert|Deux danseuses volent au-dessus d’un champ de coquelicots
 d20|betes|vert|Des oiseaux perchés sur un fil dans la brume verte
-bateau4|bateau|or|Un tentacule géant salue un petit bateau à vapeur
+bateau4|bateau|or|Un tentacule géant salue un petit bateau à vapeur|Bestiaire|Extrait de « Le Bateau de papier », éditions Margot, 2024
 aqua3|betes|nuit|Un grand poisson rouge plane au-dessus d’une baleine étoilée
 d33|paysages|rouge|Une cité perchée au-dessus d’une mer de brume rose
 d47|personnages|bleu|Une dame en robe d’hiver devant un mur enneigé
@@ -29,7 +29,7 @@ d25|betes|vert|Une grenouille géante et un petit magicien
 d09|paysages|clair|Un homme immense au pied de la montagne
 aqua2|betes|bleu|Un poisson à l’œil d’or échoué dans la tempête
 d18|betes|or|Deux morses en maillot rayé
-bateau1|bateau|nuit|Le bateau franchit une vague énorme
+bateau1|bateau|nuit|Le bateau franchit une vague énorme|Paysage|Extrait de « Le Bateau de papier », éditions Margot, 2024
 d29|personnages|clair|Une femme-pétale penchée sur un enfant casqué
 mars12|marseille|bleu|Un homme debout à la proue, entre deux falaises blanches|Calanque des contrebandiers
 d48|personnages|nuit|Une femme drapée d’or sous un ciel d’étoiles
@@ -44,7 +44,7 @@ code5|code|bleu|Un camion ambulant sous les palmes||Extrait de « Code 612 », L
 d39|paysages|rouge|Un personnage porte une lune au milieu des volcans
 d34|personnages|bleu|Un pêcheur vêtu de feuilles, sur son rocher
 d16|betes|bleu|Un papillon bleu devant un balcon habité
-bateau2|bateau|clair|Un bateau à vapeur soulevé par le vent
+bateau2|bateau|clair|Un bateau à vapeur soulevé par le vent|Paysage|Extrait de « Le Bateau de papier », éditions Margot, 2024
 d07|paysages|nuit|Une maison rouge et un marcheur dans le soir
 d26|personnages|or|Un enfant assis sur une branche basse
 mars2|marseille|clair|Une façade rose et un cycliste|Roucas Blanc
@@ -55,7 +55,7 @@ code6|code|or|Des enfants et un conteur sur une plage à l’ombre||Extrait de �
 d14|paysages|nuit|Une deux-chevaux devant un café du bord de mer
 aqua4|betes|nuit|Poissons et créatures des grands fonds
 d12|personnages|clair|Un jardinier ratisse des feuilles rouges devant une remise
-bateau3|bateau|vert|Un équipage serré dans la taverne
+bateau3|bateau|vert|Un équipage serré dans la taverne|Personnages|Extrait de « Le Bateau de papier », éditions Margot, 2024
 d50|personnages|nuit|Alice et le lièvre à l’heure du thé
 mars6|marseille|bleu|Une promeneuse au bord de l’eau|Matin à la Pointe Rouge
 d22|paysages|clair|Une ville renversée et ses rochers noirs
@@ -71,7 +71,7 @@ d32|personnages|clair|Des musiciens blottis contre un arbre
 mars3|marseille|bleu|Les maisons rouges au-dessus de l’eau|Port de Malmousque
 d06|personnages|or|Un théâtre rouge et son dragon
 d41|personnages|bleu|Un oiseleur bleu et ses oiseaux
-bateau6|bateau|rouge|Une pieuvre rose enlace une barque
+bateau6|bateau|rouge|Une pieuvre rose enlace une barque|Bestiaire|Extrait de « Le Bateau de papier », éditions Margot, 2024
 code3|code|clair|Un visage au cœur d’une rose||Extrait de « Code 612 », Les Presses de la Cité, 2026
 d15|matieres|nuit|Une silhouette faite d’écailles turquoise
 mars8|marseille|or|Les barques au mouillage dans la calanque
@@ -80,7 +80,7 @@ d19|personnages|or|Un acrobate arrive devant une procession rouge
 d23|paysages|clair|Une maison penchée contre un rocher noir
 mars9|marseille|clair|Sur la digue, sous un grand nuage|Anse de la Vieille Chapelle
 d04|personnages|bleu|Un marin à la coiffe immense, étoile au front
-bateau5|bateau|bleu|Le petit marin remonte un drôle de poisson
+bateau5|bateau|bleu|Le petit marin remonte un drôle de poisson|Personnages|Extrait de « Le Bateau de papier », éditions Margot, 2024
 mat1|matieres|bleu|Une créature moelleuse et colorée|Doux
 code4|code|vert|Trois baobabs enserrent une petite planète rouge||Extrait de « Code 612 », Les Presses de la Cité, 2026
 mars10|marseille|nuit|Les vagues contre l’escalier de pierre|Bain des Dames
