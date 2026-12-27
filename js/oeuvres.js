@@ -10,7 +10,7 @@
 const OEUVRES = `
 aqua1|betes|rouge|Une fillette face à un cavalier monté sur un poisson aux nageoires de feu|Coup de foudre, Altair Proxima V
 d01|personnages|nuit|Une femme coiffée d’une anémone, en robe de méduse||Extrait de « Pandore », Gautier-Languereau, 2021
-code2|code|bleu|Un serpent enroulé autour d’une petite planète, le Petit Prince et sa rose||Extrait de « Code 612 », Les Presses de la Cité, 2026
+code2|code|bleu|Un serpent enroulé autour d’une petite planète, le Petit Prince et sa rose|Bestiaire|Extrait de « Code 612 », Les Presses de la Cité, 2026
 mars7|marseille|bleu|Des parasols blancs au-dessus de la mer, face aux îles|Face au Frioul
 d11|personnages|vert|Deux danseuses volent au-dessus d’un champ de coquelicots
 d20|betes|vert|Des oiseaux perchés sur un fil dans la brume verte
@@ -24,7 +24,7 @@ mars1|marseille|or|Les barques sous le viaduc|Vallon des Auffes
 d40|personnages|or|Une sirène dans sa baignoire
 d38|paysages|bleu|Un phare-horloge et un plongeon arqué au bord de l’eau
 d43|matieres|or|Des oiseaux bleus sur une crosse noire, feuille d’or
-code1|code|nuit|Une silhouette devant la ville la nuit, derrière une grande baie vitrée||Extrait de « Code 612 », Les Presses de la Cité, 2026
+code1|code|nuit|Une silhouette devant la ville la nuit, derrière une grande baie vitrée|Personnages|Extrait de « Code 612 », Les Presses de la Cité, 2026
 d25|betes|vert|Une grenouille géante et un petit magicien
 d09|paysages|clair|Un homme immense au pied de la montagne
 aqua2|betes|bleu|Un poisson à l’œil d’or échoué dans la tempête
@@ -40,7 +40,7 @@ d45|paysages|vert|Des enfants cachés dans une forêt ronde
 d30|paysages|bleu|Une plage d’hiver, ses cabines et ses baigneurs
 d17|personnages|nuit|Une femme au chapeau noir et son perroquet
 mars4|marseille|bleu|Un pêcheur démêle ses filets rouges|Pêcheur sur le Vieux-Port
-code5|code|bleu|Un camion ambulant sous les palmes||Extrait de « Code 612 », Les Presses de la Cité, 2026
+code5|code|bleu|Un camion ambulant sous les palmes|Paysage|Extrait de « Code 612 », Les Presses de la Cité, 2026
 d39|paysages|rouge|Un personnage porte une lune au milieu des volcans
 d34|personnages|bleu|Un pêcheur vêtu de feuilles, sur son rocher
 d16|betes|bleu|Un papillon bleu devant un balcon habité
@@ -51,7 +51,7 @@ mars2|marseille|clair|Une façade rose et un cycliste|Roucas Blanc
 d21|personnages|or|Trois danseuses et leurs jupes en corolle
 d28|matieres|or|Une créature dorée dans un buisson d’or
 d49|personnages|clair|Une figure de feuilles rousses, un globe et une horloge
-code6|code|or|Des enfants et un conteur sur une plage à l’ombre||Extrait de « Code 612 », Les Presses de la Cité, 2026
+code6|code|or|Des enfants et un conteur sur une plage à l’ombre|Personnages|Extrait de « Code 612 », Les Presses de la Cité, 2026
 d14|paysages|nuit|Une deux-chevaux devant un café du bord de mer
 aqua4|betes|nuit|Poissons et créatures des grands fonds
 d12|personnages|clair|Un jardinier ratisse des feuilles rouges devant une remise
@@ -72,7 +72,7 @@ mars3|marseille|bleu|Les maisons rouges au-dessus de l’eau|Port de Malmousque
 d06|personnages|or|Un théâtre rouge et son dragon
 d41|personnages|bleu|Un oiseleur bleu et ses oiseaux
 bateau6|bateau|rouge|Une pieuvre rose enlace une barque|Bestiaire|Extrait de « Le Bateau de papier », éditions Margot, 2024
-code3|code|clair|Un visage au cœur d’une rose||Extrait de « Code 612 », Les Presses de la Cité, 2026
+code3|code|clair|Un visage au cœur d’une rose|Personnages|Extrait de « Code 612 », Les Presses de la Cité, 2026
 d15|matieres|nuit|Une silhouette faite d’écailles turquoise
 mars8|marseille|or|Les barques au mouillage dans la calanque
 d36|personnages|or|Un homme pousse la porte d’une ville claire
@@ -82,7 +82,7 @@ mars9|marseille|clair|Sur la digue, sous un grand nuage|Anse de la Vieille Chape
 d04|personnages|bleu|Un marin à la coiffe immense, étoile au front
 bateau5|bateau|bleu|Le petit marin remonte un drôle de poisson|Personnages|Extrait de « Le Bateau de papier », éditions Margot, 2024
 mat1|matieres|bleu|Une créature moelleuse et colorée|Doux
-code4|code|vert|Trois baobabs enserrent une petite planète rouge||Extrait de « Code 612 », Les Presses de la Cité, 2026
+code4|code|vert|Trois baobabs enserrent une petite planète rouge|Paysage|Extrait de « Code 612 », Les Presses de la Cité, 2026
 mars10|marseille|nuit|Les vagues contre l’escalier de pierre|Bain des Dames
 d37|personnages|clair|Une femme à l’écart d’une assemblée en costume
 d51|personnages|rouge|Des enfants dans une robe de feuilles rousses
